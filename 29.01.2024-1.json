@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Rodriguez",
+    "age": 28,
+    "address": {
+        "street": "John Rest",
+        "city": "Brianberg",
+        "state": "Louisiana",
+        "zip": "29435"
+    },
+    "contact": {
+        "phone": "880.348.0371x89848",
+        "servicePhone": "800880857"
+    },
+    "birthday": "1997-14-07",
+    "ip": "17.3.66.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Dog leave paper box budget pull. Thousand sell its score sister recently summer.\nMight prepare shake though business care name could.",
+        "bio": "Anyone leader wrong realize see relate. Strategy hard both rather serve several.\nSon live officer require idea. Pass future we standard. Result environmental tell word lot."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
