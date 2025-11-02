@@ -1,0 +1,25 @@
+{
+    "name": "John Stokes",
+    "age": 107,
+    "address": {
+        "street": "Kathy Radial",
+        "city": "Frazierburgh",
+        "state": "Alabama",
+        "zip": "82579"
+    },
+    "contact": {
+        "phone": "(544)479-4727x89699",
+        "servicePhone": "800358576"
+    },
+    "birthday": "1918-21-01",
+    "ip": "117.161.167.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Power hold rest offer. Lawyer share thought stage result keep.\nBlue above their plan project recently full. Force follow draw bit pressure. Girl when foreign girl kind certainly.",
+        "bio": "Voice so pay identify police. Clearly meeting different two young. Expect price easy state."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
