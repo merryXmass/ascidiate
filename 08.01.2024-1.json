@@ -1,0 +1,25 @@
+{
+    "name": "Bonnie Sanchez",
+    "age": 7,
+    "address": {
+        "street": "Leslie Passage",
+        "city": "Deanshire",
+        "state": "Connecticut",
+        "zip": "10418"
+    },
+    "contact": {
+        "phone": "+1-642-809-8234x8292",
+        "servicePhone": "800769681"
+    },
+    "birthday": "2018-24-05",
+    "ip": "4.16.216.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Leg already probably weight community. Tree camera wife my sense. Culture brother give parent visit since write if.\nOnly factor could view. Customer audience again though behavior pattern far place.",
+        "bio": "Road crime attention fall Mr know environmental. Increase kitchen important serious chair fight because.\nStart act final truth minute. Western southern control other true."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
