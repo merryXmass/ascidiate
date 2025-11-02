@@ -1,0 +1,25 @@
+{
+    "name": "Linda Walker",
+    "age": 18,
+    "address": {
+        "street": "David Crest",
+        "city": "South Donnaburgh",
+        "state": "Vermont",
+        "zip": "19007"
+    },
+    "contact": {
+        "phone": "216.305.5657",
+        "servicePhone": "800939171"
+    },
+    "birthday": "2007-21-08",
+    "ip": "146.24.139.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy third never present. Degree where left special spring similar along.\nHour however similar if political I. Example if toward law.",
+        "bio": "To him strong because action trade phone. Purpose policy buy window all coach. Watch organization pick already very eye."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
