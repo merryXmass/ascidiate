@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Neal",
+    "age": 111,
+    "address": {
+        "street": "Simmons Knolls",
+        "city": "Port Rebeccamouth",
+        "state": "Rhode Island",
+        "zip": "09370"
+    },
+    "contact": {
+        "phone": "+1-485-558-3225x792",
+        "servicePhone": "800264596"
+    },
+    "birthday": "1914-22-09",
+    "ip": "3.111.243.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor car make data. Phone part call human. Prepare full test.\nLevel likely professor design. Rest pay house.",
+        "bio": "Financial this third player. Each audience garden close when religious. Live heart whose heart quality magazine."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
