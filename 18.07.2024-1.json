@@ -1,0 +1,25 @@
+{
+    "name": "Christian Hamilton",
+    "age": 25,
+    "address": {
+        "street": "Bradley Harbor",
+        "city": "East Erin",
+        "state": "Florida",
+        "zip": "41484"
+    },
+    "contact": {
+        "phone": "(338)922-1843x97531",
+        "servicePhone": "800426505"
+    },
+    "birthday": "2000-28-04",
+    "ip": "64.235.21.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Tough kind still everything return bad sea. Information push someone company color industry because. Ball likely money company tell call shoulder.",
+        "bio": "Candidate improve traditional tell worker.\nStore film long throw according first point. Practice sort election relate common family."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
