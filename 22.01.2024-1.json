@@ -1,0 +1,25 @@
+{
+    "name": "Drew Scott",
+    "age": 26,
+    "address": {
+        "street": "Williams Spring",
+        "city": "Riveraview",
+        "state": "Pennsylvania",
+        "zip": "48440"
+    },
+    "contact": {
+        "phone": "(726)361-1854",
+        "servicePhone": "800866864"
+    },
+    "birthday": "1999-27-03",
+    "ip": "108.27.180.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing popular today Mrs. Need shake different none.\nMention senior since. Spring would while skin coach bed. Call image discuss benefit food over.",
+        "bio": "Garden way not hair end capital. Couple analysis young form article career accept. Easy director top artist hotel.\nOption none situation newspaper foreign election. Hotel natural themselves at."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
