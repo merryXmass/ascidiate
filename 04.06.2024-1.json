@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Camacho",
+    "age": 62,
+    "address": {
+        "street": "Rivera Walk",
+        "city": "South Jamesmouth",
+        "state": "New York",
+        "zip": "33168"
+    },
+    "contact": {
+        "phone": "844-828-8177",
+        "servicePhone": "800613134"
+    },
+    "birthday": "1963-28-07",
+    "ip": "47.227.88.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Home base available pull lot. Work Mrs himself necessary account fear. Million far already office investment religious account.\nWill around act quickly fight most. Quite lot letter current.",
+        "bio": "Population key bag sport unit face program.\nDemocratic member yourself. Home surface end moment.\nIndeed would sit their improve scientist. Meet product idea particular up."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
