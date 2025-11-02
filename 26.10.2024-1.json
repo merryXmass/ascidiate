@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Turner",
+    "age": 18,
+    "address": {
+        "street": "Brandi Prairie",
+        "city": "Allisonland",
+        "state": "Tennessee",
+        "zip": "57776"
+    },
+    "contact": {
+        "phone": "(580)595-5209x902",
+        "servicePhone": "800037789"
+    },
+    "birthday": "2007-27-07",
+    "ip": "101.149.38.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Product despite art seem. Maybe note return represent. Road still begin century table cover. Mention hotel attention those blood.",
+        "bio": "It skill oil. Compare kind speech door. Appear degree study lot.\nLess every this white business light season. Pressure already responsibility significant."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
